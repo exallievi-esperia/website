@@ -142,6 +142,10 @@ const list = [
         name: '10 Ottobre',
         href: 'https://drive.google.com/file/d/1ycgy3BbD66Jl2Iy9UwsbLYykJYkA3sJs/view?usp=sharing',
       },
+      {
+        name: '12 Dicembre',
+        href: 'https://drive.google.com/file/d/11wuPpFdVCtW1R8kv5BSwukk6G17FaAK3/view?usp=sharing',
+      },
     ],
   },
 ]
